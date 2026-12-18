@@ -608,3 +608,34 @@ a {
     text-align: center;
   }
 }
+.profile-image-wrapper {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.profile-card {
+  text-align: center;
+}
+
+.profile-card h2 {
+  margin: 12px 0;
+}
+
+.profile-label {
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 600;
+}

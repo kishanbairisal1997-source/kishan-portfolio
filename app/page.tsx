@@ -217,12 +217,17 @@ export default function Home() {
           </p>
 
           <div className="hero-actions">
-            <a href="#projects" className="primary-button">
-              Explore My Work ↗
-            </a>
-            <a href="#contact" className="secondary-button">
-              Contact Me
-            </a>
+              <a href="#projects" className="primary-button">
+                Explore My Work ↗
+              </a>
+
+              <a
+                href="/Kishan-Bairisal-Resume.pdf"
+                download="Kishan-Bairisal-Resume.pdf"
+                className="secondary-button"
+              >
+                Download Resume ↓
+              </a>
           </div>
 
           <div className="hero-stats">
@@ -242,20 +247,32 @@ export default function Home() {
         </div>
 
         <div className="hero-visual">
-          <div className="profile-card">
-            <div className="profile-icon">KB</div>
-            <p className="profile-label">REACT NATIVE DEVELOPER</p>
-            <h2>Kishan Bairisal</h2>
-            <p>JavaScript · TypeScript · React Native</p>
-            <div className="profile-line" />
-            <div className="profile-bottom">
-              <span>Bangalore, India</span>
-              <span>Android & iOS</span>
-            </div>
-          </div>
-          <div className="floating-tag tag-one">React Native</div>
-          <div className="floating-tag tag-two">TypeScript</div>
-        </div>
+  <div className="profile-card">
+    <div className="profile-image-wrapper">
+      <img
+        src="/profile.png"
+        alt="Kishan Bairisal - React Native Developer"
+        className="profile-image"
+      />
+    </div>
+
+    <p className="profile-label">REACT NATIVE DEVELOPER</p>
+
+    <h2>Kishan Bairisal</h2>
+
+    <p>JavaScript · TypeScript · React Native</p>
+
+    <div className="profile-line" />
+
+    <div className="profile-bottom">
+      <span>Bengaluru, India</span>
+      <span>Android & iOS</span>
+    </div>
+  </div>
+
+  <div className="floating-tag tag-one">React Native</div>
+  <div className="floating-tag tag-two">TypeScript</div>
+       </div>
       </section>
 
       <section className="section about-section" id="about">
