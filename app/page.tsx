@@ -222,14 +222,14 @@ export default function Home() {
               </a>
 
             <a
-  href="/Kishan-Bairisal-Resume.pdf"
-  download="Kishan-Bairisal-Resume.pdf"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="secondary-button"
->
-  Download Resume ↓
-</a>
+                href="/Kishan_Bairisal_Resume.pdf"
+                download="Kishan_Bairisal_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-6 py-3 text-white font-semibold hover:bg-blue-700 transition"
+            >
+              Download Resume ↓
+          </a>
           </div>
 
           <div className="hero-stats">
