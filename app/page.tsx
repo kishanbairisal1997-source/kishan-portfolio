@@ -221,13 +221,15 @@ export default function Home() {
                 Explore My Work ↗
               </a>
 
-              <a
-                href="/Kishan-Bairisal-Resume.pdf"
-                download="Kishan-Bairisal-Resume.pdf"
-                className="secondary-button"
-              >
-                Download Resume ↓
-              </a>
+            <a
+  href="/Kishan-Bairisal-Resume.pdf"
+  download="Kishan-Bairisal-Resume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="secondary-button"
+>
+  Download Resume ↓
+</a>
           </div>
 
           <div className="hero-stats">
